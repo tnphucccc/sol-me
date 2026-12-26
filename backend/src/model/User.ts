@@ -4,10 +4,10 @@ import mongoose, { Document, Schema } from 'mongoose';
 interface IUser extends Document {
   name: string;
   email: string;
-  publicKey?: string;
-  privateKey?: string;
+  publicKey?: string | null;
+  privateKey?: string | null;
   userId: string;
-  balance?: number;
+  balance?: number | null;
 }
 
 // Define the schema for the User model
